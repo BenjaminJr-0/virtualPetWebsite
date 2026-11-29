@@ -1,0 +1,47 @@
+body {
+    background-color: #ccc9e7;
+    margin: 0;
+    font-family: 'Brush Script MT', cursive;
+}
+
+.navbar{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    background-color: #6c6f7d;
+    color: white;
+    height: 60px;
+    padding: 0 20px;
+    gap: 30px;
+}
+.navLinks{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+.navLinks a{
+    color: white;
+    text-decoration: none;
+}
+.navLinks a:hover {
+    color:#386150;
+    text-decoration: underline;
+}
+
+
+.logo, .logo a{
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.logo img {
+    height: 100%;
+    display: flex;
+    width: auto;
+    align-items: center;
+    object-fit: contain;
+    margin-right:auto;
+}
